@@ -1,0 +1,5 @@
+CKRPRO GLORY — Railway Deploy
+1. New project from this repo/folder
+2. Set start command: python app.py
+3. PORT is auto from Railway env
+4. Open the public URL — no login needed (user panel only)
